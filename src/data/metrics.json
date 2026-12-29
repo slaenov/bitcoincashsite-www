@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-28T16:40:11.888Z",
+	"generatedAt": "2026-12-29T15:00:56.538Z",
 	"sources": [
 		"https://blockchair.com",
 		"https://www.coingecko.com",
@@ -11,85 +11,85 @@
 		"bch": {
 			"name": "Bitcoin Cash",
 			"blockTime": "10 min",
-			"priceUsd": 180.06,
-			"marketCapUsd": 3626617213,
-			"priceAsOf": "2026-12-28T16:40:11.888Z",
-			"tx24h": 11990,
-			"medianFeeUsd": 0.00081500265,
+			"priceUsd": 181.33,
+			"marketCapUsd": 3651545028,
+			"priceAsOf": "2026-12-29T15:00:56.538Z",
+			"tx24h": 14486,
+			"medianFeeUsd": 0.0007309211000000001,
 			"feeBasis": "median",
-			"statsAsOf": "2026-12-28T16:40:11.888Z",
-			"height": 983732,
-			"blocks24h": 155,
-			"hashrate": 4313517732953494000,
-			"nodes": 599,
-			"mempoolTx": 105,
-			"chainSizeBytes": 218479740312
+			"statsAsOf": "2026-12-29T15:00:56.538Z",
+			"height": 983855,
+			"blocks24h": 128,
+			"hashrate": 3452375792503824400,
+			"nodes": 587,
+			"mempoolTx": 303,
+			"chainSizeBytes": 218493041002
 		},
 		"btc": {
 			"name": "Bitcoin Core",
 			"blockTime": "10 min",
-			"priceUsd": 48361,
-			"marketCapUsd": 972981759647,
-			"priceAsOf": "2026-12-28T16:40:11.888Z",
-			"tx24h": 939386,
-			"medianFeeUsd": 0.01015266,
+			"priceUsd": 48365,
+			"marketCapUsd": 973326025129,
+			"priceAsOf": "2026-12-29T15:00:56.538Z",
+			"tx24h": 889849,
+			"medianFeeUsd": 0.01015833,
 			"feeBasis": "median",
-			"statsAsOf": "2026-12-28T16:40:11.888Z"
+			"statsAsOf": "2026-12-29T15:00:56.538Z"
 		},
 		"ltc": {
 			"name": "Litecoin",
 			"blockTime": "2.5 min",
-			"priceUsd": 39.7,
-			"marketCapUsd": 3084269845,
-			"priceAsOf": "2026-12-28T16:40:11.888Z",
-			"tx24h": 226516,
-			"medianFeeUsd": 0.0001674234,
+			"priceUsd": 40.04,
+			"marketCapUsd": 3122601511,
+			"priceAsOf": "2026-12-29T15:00:56.538Z",
+			"tx24h": 412535,
+			"medianFeeUsd": 0.0000516516,
 			"feeBasis": "median",
-			"statsAsOf": "2026-12-28T16:40:11.888Z"
+			"statsAsOf": "2026-12-29T15:00:56.538Z"
 		},
 		"eth": {
 			"name": "Ethereum",
 			"blockTime": "12 s",
-			"priceUsd": 1537.27,
-			"marketCapUsd": 188016049221,
-			"priceAsOf": "2026-12-28T16:40:11.888Z",
-			"tx24h": 1767810,
-			"medianFeeUsd": 0.017046298554375085,
+			"priceUsd": 1551.02,
+			"marketCapUsd": 189810971325,
+			"priceAsOf": "2026-12-29T15:00:56.538Z",
+			"tx24h": 1861302,
+			"medianFeeUsd": 0.023156623763363058,
 			"feeBasis": "median",
-			"statsAsOf": "2026-12-28T16:40:11.888Z"
+			"statsAsOf": "2026-12-29T15:00:56.538Z"
 		},
 		"sol": {
 			"name": "Solana",
 			"blockTime": "~0.4 s",
-			"priceUsd": 58.67,
-			"marketCapUsd": 35004362037,
-			"priceAsOf": "2026-12-28T16:40:11.888Z",
-			"tx24h": 181431485,
-			"medianFeeUsd": 0.00031059897999999997,
+			"priceUsd": 59.76,
+			"marketCapUsd": 35680319515,
+			"priceAsOf": "2026-12-29T15:00:56.538Z",
+			"tx24h": 165752746,
+			"medianFeeUsd": 0.00031816224,
 			"feeBasis": "median",
-			"statsAsOf": "2026-12-28T16:40:11.888Z"
+			"statsAsOf": "2026-12-29T15:00:56.538Z"
 		},
 		"kas": {
 			"name": "Kaspa",
 			"blockTime": "~0.1 s",
-			"priceUsd": 0.02258723,
-			"marketCapUsd": 629020066,
-			"priceAsOf": "2026-12-28T16:40:11.888Z",
-			"tx24h": 62481,
-			"medianFeeUsd": 0.00005678429622,
+			"priceUsd": 0.02226676,
+			"marketCapUsd": 620566496,
+			"priceAsOf": "2026-12-29T15:00:56.538Z",
+			"tx24h": 63455,
+			"medianFeeUsd": 0.000056357169559999995,
 			"feeBasis": "median",
-			"statsAsOf": "2026-12-28T16:40:11.888Z"
+			"statsAsOf": "2026-12-29T15:00:56.538Z"
 		},
 		"ada": {
 			"name": "Cardano",
 			"blockTime": "20 s",
-			"priceUsd": 0.122015,
-			"marketCapUsd": 4588738803,
-			"priceAsOf": "2026-12-28T16:40:11.888Z",
-			"tx24h": 22305,
-			"medianFeeUsd": 0.038685465439589395,
+			"priceUsd": 0.123157,
+			"marketCapUsd": 4633763738,
+			"priceAsOf": "2026-12-29T15:00:56.538Z",
+			"tx24h": 24263,
+			"medianFeeUsd": 0.03904754224598215,
 			"feeBasis": "average",
-			"statsAsOf": "2026-12-28T16:40:11.888Z"
+			"statsAsOf": "2026-12-29T15:00:56.538Z"
 		}
 	}
 }
